@@ -1,0 +1,311 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  background-color: #FFFDF6;
+}
+
+.main{
+    display: flex;
+    gap: 50px;
+}
+
+/* Green Section */
+.div_1 {
+  width: 500px;
+  height: 800px;
+  background: white;
+  border-radius: 30px;
+  border: 5px solid #06d001;
+}
+
+.div_2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 39px 55px;
+  overflow: hidden;
+  justify-content: space-between;
+  height: calc(100% - 92px);
+  /* border: 2px solid red; */
+}
+
+.register_text {
+  color: #06d001;
+  font-size: 46px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.register_text:hover {
+  color: #059212;
+}
+
+.form_items {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-sizing: border-box;
+  margin-bottom: 30px;
+}
+
+.form_items input {
+  padding: 15px 0px;
+  padding-left: 15px;
+  padding-right: 190px;
+  border: 3px solid #06d001;
+  color: #059212;
+  font: "Poppins", sans-serif;
+  border-radius: 10px;
+  background: transparent;
+}
+
+.form_items input:hover {
+  border: 3px solid #059212;
+}
+
+.form_items input:focus {
+  border: 3px solid #059212;
+  outline: none;
+}
+
+.form_items input:hover::placeholder {
+  color: #059212;
+}
+
+.form_items input:focus::placeholder {
+  color: #059212;
+}
+
+.form_items input::placeholder {
+  color: #06d001;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+}
+
+.button {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.button button {
+  border: none;
+  padding: 14px 83px;
+  border-radius: 100px;
+  background: #06d001;
+  font-size: 19px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  color: white;
+  cursor: pointer;
+}
+
+.button button:hover {
+  background: #059212;
+  color: white;
+}
+
+
+
+
+
+/*Blue Section */
+.blue_div_1 {
+  width: 500px;
+  height: 800px;
+  border-radius: 30px;
+  border: 5px solid #279EFF;
+  background: white;
+}
+
+.blue_div_2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 39px 55px;
+  overflow: hidden;
+  justify-content: space-between;
+  height: calc(100% - 92px);
+  /* border: 2px solid red; */
+}
+
+.blue_register_text {
+  color: #279EFF;
+  font-size: 46px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.blue_register_text:hover {
+  color: #3572EF;
+}
+
+.blue_form_items {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-sizing: border-box;
+  margin-bottom: 30px;
+}
+
+.blue_form_items input {
+  padding: 15px 0px;
+  padding-left: 15px;
+  padding-right: 190px;
+  border: 3px solid #279EFF;
+  color: #3572EF;
+  font: "Poppins", sans-serif;
+  border-radius: 10px;
+  background: transparent;
+}
+
+.blue_form_items input:hover {
+  border: 3px solid #3572EF;
+}
+
+.blue_form_items input:focus {
+  border: 3px solid #3572EF;
+  outline: none;
+}
+
+.blue_form_items input:hover::placeholder {
+  color: #3572EF;
+}
+
+.blue_form_items input:focus::placeholder {
+  color: #3572EF;
+}
+
+.blue_form_items input::placeholder {
+  color: #279EFF;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+}
+
+.blue_button {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.blue_button button {
+  border: none;
+  padding: 14px 83px;
+  border-radius: 100px;
+  background: #279EFF;
+  font-size: 19px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  color: white;
+  cursor: pointer;
+}
+
+.blue_button button:hover {
+  background: #3572EF;
+  color: white;
+}
+
+
+
+/*Purple Section */
+.purple_div_1 {
+  width: 500px;
+  height: 800px;
+  border-radius: 30px;
+  border: 5px solid #c30eff;
+  background: white;
+}
+
+.purple_div_2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 39px 55px;
+  overflow: hidden;
+  justify-content: space-between;
+  height: calc(100% - 92px);
+  /* border: 2px solid red; */
+}
+
+.purple_register_text {
+  color: #c30eff;
+  font-size: 46px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.purple_register_text:hover {
+  color: #a30ad6;
+}
+
+.purple_form_items {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-sizing: border-box;
+  margin-bottom: 30px;
+}
+
+.purple_form_items input {
+  padding: 15px 0px;
+  padding-left: 15px;
+  padding-right: 190px;
+  border: 3px solid #c30eff;
+  color: #a30ad6;
+  font: "Poppins", sans-serif;
+  border-radius: 10px;
+  background: transparent;
+}
+
+.purple_form_items input:hover {
+  border: 3px solid #a30ad6;
+}
+
+.purple_form_items input:focus {
+  border: 3px solid #a30ad6;
+  outline: none;
+}
+
+.purple_form_items input:hover::placeholder {
+  color: #a30ad6;
+}
+
+.purple_form_items input:focus::placeholder {
+  color: #a30ad6;
+}
+
+.purple_form_items input::placeholder {
+  color: #c30eff;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+}
+
+.purple_button {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.purple_button button {
+  border: none;
+  padding: 14px 83px;
+  border-radius: 100px;
+  background: #c30eff;
+  font-size: 19px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  color: white;
+  cursor: pointer;
+}
+
+.purple_button button:hover {
+  background: #a30ad6;
+  color: white;
+}
