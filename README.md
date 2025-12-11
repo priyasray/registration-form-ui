@@ -16,8 +16,8 @@ https://priyasray.github.io/registration-form-ui/
 
 ## 🛠️ Built With
 
-- **HTML5**
-- **CSS3**
+- **HTML**
+- **CSS**
 
 ---
 
